@@ -1,36 +1,88 @@
-This is a [Next.js](https://nextjs.org/) project bootstrapped with [`create-next-app`](https://github.com/vercel/next.js/tree/canary/packages/create-next-app).
+# Tech AI - Aplicación Financiera
 
-## Getting Started
+Este es un proyecto de aplicación financiera desarrollado con [Next.js](https://nextjs.org/) que proporciona un dashboard completo para la gestión y análisis de datos financieros.
 
-First, run the development server:
+## Características
 
+- **Dashboard Financiero**: Interfaz completa para visualización de KPIs financieros
+- **Análisis de Créditos**: Sistema de análisis y gestión de créditos
+- **Control de Riesgos**: Herramientas para evaluación y control de riesgos
+- **Insights Ejecutivos**: Dashboard ejecutivo con métricas clave
+- **Gestión de Transacciones**: Sistema de seguimiento de transacciones
+- **Interfaz Responsiva**: Diseño adaptativo para desktop y móvil
+
+## Tecnologías Utilizadas
+
+- **Next.js 14**: Framework de React con App Router
+- **TypeScript**: Tipado estático para mayor robustez
+- **Tailwind CSS**: Framework de CSS utilitario
+- **Shadcn/ui**: Componentes de UI modernos
+- **NextAuth.js**: Autenticación y autorización
+- **React Query**: Gestión de estado del servidor
+
+## Instalación
+
+1. Clona el repositorio:
 ```bash
-npm run dev
-# or
-yarn dev
-# or
-pnpm dev
-# or
-bun dev
+git clone <tu-nuevo-repositorio>
+cd tech-ai
 ```
 
-Open [http://localhost:3000](http://localhost:3000) with your browser to see the result.
+2. Instala las dependencias:
+```bash
+npm install
+# o
+yarn install
+```
 
-You can start editing the page by modifying `app/page.tsx`. The page auto-updates as you edit the file.
+3. Configura las variables de entorno:
+```bash
+cp .env.example .env.local
+```
 
-This project uses [`next/font`](https://nextjs.org/docs/basic-features/font-optimization) to automatically optimize and load Inter, a custom Google Font.
+4. Ejecuta el servidor de desarrollo:
+```bash
+npm run dev
+# o
+yarn dev
+```
 
-## Learn More
+Abre [http://localhost:3000](http://localhost:3000) en tu navegador para ver la aplicación.
 
-To learn more about Next.js, take a look at the following resources:
+## Estructura del Proyecto
 
-- [Next.js Documentation](https://nextjs.org/docs) - learn about Next.js features and API.
-- [Learn Next.js](https://nextjs.org/learn) - an interactive Next.js tutorial.
+```
+src/
+├── app/                    # App Router de Next.js
+│   ├── (auth)/            # Rutas de autenticación
+│   ├── (root)/            # Rutas principales
+│   └── api/               # API routes
+├── components/            # Componentes reutilizables
+├── hooks/                 # Custom hooks
+├── lib/                   # Utilidades y configuraciones
+├── providers/             # Providers de contexto
+└── types/                 # Definiciones de tipos TypeScript
+```
 
-You can check out [the Next.js GitHub repository](https://github.com/vercel/next.js/) - your feedback and contributions are welcome!
+## Scripts Disponibles
 
-## Deploy on Vercel
+- `npm run dev` - Ejecuta el servidor de desarrollo
+- `npm run build` - Construye la aplicación para producción
+- `npm run start` - Ejecuta la aplicación en modo producción
+- `npm run lint` - Ejecuta el linter
 
-The easiest way to deploy your Next.js app is to use the [Vercel Platform](https://vercel.com/new?utm_medium=default-template&filter=next.js&utm_source=create-next-app&utm_campaign=create-next-app-readme) from the creators of Next.js.
+## Contribución
 
-Check out our [Next.js deployment documentation](https://nextjs.org/docs/deployment) for more details.
+1. Fork el proyecto
+2. Crea una rama para tu feature (`git checkout -b feature/AmazingFeature`)
+3. Commit tus cambios (`git commit -m 'Add some AmazingFeature'`)
+4. Push a la rama (`git push origin feature/AmazingFeature`)
+5. Abre un Pull Request
+
+## Licencia
+
+Este proyecto está bajo la Licencia MIT. Ver el archivo `LICENSE` para más detalles.
+
+## Contacto
+
+Para preguntas o soporte, por favor abre un issue en el repositorio.
