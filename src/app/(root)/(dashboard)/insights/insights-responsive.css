@@ -1,0 +1,198 @@
+/* Estilos responsive específicos para el módulo Insights */
+
+/* Breakpoint personalizado para pantallas muy pequeñas */
+@media (max-width: 480px) {
+  .xs\:inline {
+    display: inline;
+  }
+  
+  .xs\:hidden {
+    display: none;
+  }
+}
+
+/* Mejoras para pantallas pequeñas */
+@media (max-width: 640px) {
+  /* Asegurar que los tabs no se desborden */
+  .tabs-responsive {
+    overflow-x: auto;
+    scrollbar-width: none; /* Firefox */
+    -ms-overflow-style: none; /* IE and Edge */
+  }
+  
+  .tabs-responsive::-webkit-scrollbar {
+    display: none; /* Chrome, Safari, Opera */
+  }
+  
+  /* Mejorar legibilidad en móviles */
+  .mobile-text {
+    font-size: 0.875rem;
+    line-height: 1.25rem;
+  }
+  
+  /* Optimizar espaciado en móviles */
+  .mobile-spacing {
+    gap: 0.5rem;
+  }
+  
+  /* Asegurar que los botones no se corten */
+  .mobile-button {
+    min-width: auto;
+    flex-shrink: 0;
+  }
+}
+
+/* Mejoras para tablets */
+@media (min-width: 641px) and (max-width: 1024px) {
+  /* Optimizar grid para tablets */
+  .tablet-grid {
+    grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+  }
+  
+  /* Mejorar espaciado en tablets */
+  .tablet-spacing {
+    gap: 1rem;
+  }
+}
+
+/* Mejoras para pantallas grandes */
+@media (min-width: 1025px) {
+  /* Mantener el diseño desktop original */
+  .desktop-optimized {
+    max-width: 1400px;
+    margin: 0 auto;
+  }
+}
+
+/* Utilidades para truncar texto */
+.line-clamp-2 {
+  display: -webkit-box;
+  -webkit-line-clamp: 2;
+  -webkit-box-orient: vertical;
+  overflow: hidden;
+}
+
+.line-clamp-3 {
+  display: -webkit-box;
+  -webkit-line-clamp: 3;
+  -webkit-box-orient: vertical;
+  overflow: hidden;
+}
+
+/* Mejoras para tablas responsive */
+@media (max-width: 768px) {
+  .table-responsive {
+    overflow-x: auto;
+    -webkit-overflow-scrolling: touch;
+  }
+  
+  .table-responsive table {
+    min-width: 600px;
+  }
+}
+
+/* Mejoras para cards en móviles */
+@media (max-width: 640px) {
+  .mobile-card {
+    padding: 0.75rem;
+  }
+  
+  .mobile-card-header {
+    padding-bottom: 0.5rem;
+  }
+  
+  .mobile-card-content {
+    padding-top: 0.5rem;
+  }
+}
+
+/* Optimizaciones para el header */
+@media (max-width: 640px) {
+  .mobile-header {
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 0.75rem;
+  }
+  
+  .mobile-header-buttons {
+    flex-wrap: wrap;
+    gap: 0.5rem;
+    width: 100%;
+  }
+  
+  .mobile-header-buttons > * {
+    flex: 1;
+    min-width: 0;
+  }
+}
+
+/* Mejoras para el contenido principal */
+@media (max-width: 640px) {
+  .mobile-content {
+    padding: 0.5rem;
+  }
+  
+  .mobile-tabs {
+    margin: 0 -0.5rem;
+  }
+  
+  .mobile-tabs-content {
+    padding: 0.5rem;
+  }
+}
+
+/* Optimizaciones para métricas */
+@media (max-width: 640px) {
+  .mobile-metrics {
+    grid-template-columns: repeat(2, 1fr);
+    gap: 0.5rem;
+  }
+}
+
+@media (max-width: 480px) {
+  .mobile-metrics {
+    grid-template-columns: 1fr;
+  }
+}
+
+/* Mejoras para gráficos */
+@media (max-width: 640px) {
+  .mobile-charts {
+    grid-template-columns: 1fr;
+    gap: 1rem;
+  }
+  
+  .mobile-chart-container {
+    min-height: 200px;
+  }
+}
+
+/* Optimizaciones para filtros */
+@media (max-width: 640px) {
+  .mobile-filters {
+    padding: 0.75rem;
+  }
+  
+  .mobile-filter-grid {
+    grid-template-columns: 1fr;
+    gap: 0.75rem;
+  }
+}
+
+/* Mejoras para navegación */
+@media (max-width: 640px) {
+  .mobile-nav {
+    overflow-x: auto;
+    scrollbar-width: none;
+    -ms-overflow-style: none;
+  }
+  
+  .mobile-nav::-webkit-scrollbar {
+    display: none;
+  }
+  
+  .mobile-nav-item {
+    flex-shrink: 0;
+    min-width: auto;
+  }
+}
